@@ -2,7 +2,7 @@
 
 A two-player C++ mini-golf game with a custom 3D engine, built for the **2024–2025 Ubisoft Toronto NEXT Programming Challenge**. The starter kit can only draw 2D lines. Everything between the keyboard and those lines—sparse-set ECS, rigid-body physics, perspective projection, and CPU hidden-line removal—is custom code.
 
-![Screenshot of the 3D wireframe mini-golf course](MiniGolfScreenshot.png)
+<img src="MiniGolfScreenshot.png" width="800" alt="Screenshot of the 3D wireframe mini-golf course">
 
 ---
 
